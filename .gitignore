@@ -1,0 +1,23 @@
+
+# Assignment submission archives
+Assignment1.zip
+Assignment2.zip
+Assignment3.zip
+
+# Generated build outputs
+**/build/*.o
+**/build/*.lst
+**/build/*.map
+**/build/*.elf
+**/build/*.hex
+
+# Temporary files
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.vscode/
+.idea/
